@@ -2,7 +2,7 @@ import ThemeToggle from "./theme-toggle";
 
 // Single-screen recruiter portfolio. Content lives in the consts below — edit here.
 const CV_URL: string | null = "/cv.pdf";
-const UPDATED = "Jul 2026";
+const UPDATED = "Dec 2026";
 
 const CONTACTS = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/codelit/", external: true },
@@ -16,7 +16,7 @@ const STATS = [
   { value: "3 yrs", label: "at Ecommpay" },
   { value: "4", label: "plugins from scratch" },
   { value: "15+", label: "payment methods" },
-  { value: "8+", label: "platforms" },
+  { value: "9", label: "platforms" },
 ];
 
 const STACK = ["PHP", "TypeScript", "Node.js", "React", "Apex", "Docker"];
@@ -73,7 +73,7 @@ export default function Home() {
 
       <p className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-900 dark:text-neutral-100">
         3 years at Ecommpay building payment gateway integrations. 4 plugins
-        from scratch. 15+ payment methods. 8+ platforms.
+        from scratch. 15+ payment methods. 9 platforms.
       </p>
 
       <dl className="mt-9 grid gap-3 font-mono text-sm">
